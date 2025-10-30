@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-01T22:37:34 IST" name="Default suite" finished-at="2025-09-01T22:37:39 IST" duration-ms="4894">
+    <groups>
+    </groups>
+    <test started-at="2025-09-01T22:37:34 IST" name="Default test" finished-at="2025-09-01T22:37:39 IST" duration-ms="4894">
+      <class name="com.ninzahrm.unified.UpdateProjectInBE">
+        <test-method is-config="true" signature="databaseconnection()[pri:0, instance:com.ninzahrm.unified.UpdateProjectInBE@38e79ae3]" started-at="2025-09-01T22:37:18 IST" name="databaseconnection" finished-at="2025-09-01T22:37:34 IST" duration-ms="15943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- databaseconnection -->
+        <test-method signature="update()[pri:0, instance:com.ninzahrm.unified.UpdateProjectInBE@38e79ae3]" started-at="2025-09-01T22:37:34 IST" name="update" finished-at="2025-09-01T22:37:39 IST" duration-ms="4784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- update -->
+        <test-method is-config="true" signature="disConnectDatabase()[pri:0, instance:com.ninzahrm.unified.UpdateProjectInBE@38e79ae3]" started-at="2025-09-01T22:37:39 IST" name="disConnectDatabase" finished-at="2025-09-01T22:37:54 IST" duration-ms="15449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- disConnectDatabase -->
+      </class> <!-- com.ninzahrm.unified.UpdateProjectInBE -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
